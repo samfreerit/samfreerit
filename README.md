@@ -17,18 +17,6 @@ I enjoy solving real-world problems with data-driven insights and building intel
 
 ---
 
-## 💼 Experience
-
-### 🧠 **Data Analyst — ai adventures** *(June 2024 - Present)*
-- Automated data cleaning using Python, reducing manual efforts by **30%**.  
-- Built insightful data visualizations using **Pandas** and **Power BI**.  
-- Supported **AI & Computer Vision** projects with analytical insights.
-
-### 💻 **Software Developer Intern — Kris Kross** *(March 2024 – May 2024)*
-- Developed and optimized **CRM modules** in Python, improving efficiency by **20%**.  
-- Conducted rigorous testing, debugging, and optimization for reliability.
-
----
 
 ## 🧩 Technical Skills
 
